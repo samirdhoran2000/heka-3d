@@ -8,5 +8,5 @@ export default defineConfig({
     host: true,
     open: true
   },
-  base: "/heka3d/"
+  base: "/heka-3d/"
 })
